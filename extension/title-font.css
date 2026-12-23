@@ -1,42 +1,39 @@
 /* every spot found using youtube marquee, plus anything nested inside it */
 :is(
-  /* watch page */
+  /* desktop watch page */
   ytd-watch-metadata h1,
   .ytPlayerOverlayVideoDetailsRendererTitle,
-  .ytVideoTitleHeaderViewModelTitle,
   ytd-video-description-header-renderer h2,
   ytd-video-description-infocards-section-renderer h3,
-  .ytwFactoidRendererValue,
   ytd-video-description-transcript-section-renderer #title,
   ytd-comments-header-renderer h2,
   ytd-engagement-panel-title-header-renderer h2,
   ytd-playlist-panel-renderer h3 .title,
   ytd-rich-list-header-renderer yt-formatted-string,
 
-  /* channel, search, home */
-  .ytPageHeaderViewModelTitle,
-  .ytShelfHeaderLayoutTitle,
+  /* desktop channel, search, home */
   ytd-shelf-renderer #title,
-  ytd-rich-shelf-renderer #title
-),
-:is(
-  ytd-watch-metadata h1,
-  .ytPlayerOverlayVideoDetailsRendererTitle,
+  ytd-rich-shelf-renderer #title,
+
+  /* mobile */
+  .ytVideoMetadataViewModelTitle,
+  .ytm-rich-list-header-title,
+  .engagement-panel-section-list-header-title,
+  .primary-info .header-title,
+  .ytwPlayerSeekOverlayDuration,
+  .mobile-topbar-title,
+  .shelf-title,
+
+  /* shared by both */
   .ytVideoTitleHeaderViewModelTitle,
-  ytd-video-description-header-renderer h2,
-  ytd-video-description-infocards-section-renderer h3,
   .ytwFactoidRendererValue,
-  ytd-video-description-transcript-section-renderer #title,
-  ytd-comments-header-renderer h2,
-  ytd-engagement-panel-title-header-renderer h2,
-  ytd-playlist-panel-renderer h3 .title,
-  ytd-rich-list-header-renderer yt-formatted-string,
   .ytPageHeaderViewModelTitle,
-  .ytShelfHeaderLayoutTitle,
-  ytd-shelf-renderer #title,
-  ytd-rich-shelf-renderer #title
-) * {
-  font-family: "YouTube Sans", "Roboto", sans-serif !important;
-  font-stretch: normal !important;
-  font-variation-settings: normal !important;
+  .ytShelfHeaderLayoutTitle
+) {
+  &,
+  & * {
+    font-family: "YouTube Sans", "Roboto", sans-serif !important;
+    font-stretch: normal !important;
+    font-variation-settings: normal !important;
+  }
 }
